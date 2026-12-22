@@ -10,6 +10,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-FXX_SOON-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@fxxsoon.official)
 [![Instagram](https://img.shields.io/badge/Instagram-@soonfxx-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/soonfxx)
+[![Facebook](https://img.shields.io/badge/Facebook-Fxxsoon-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/people/Fxxsoon/61593891195098/)
 [![Website](https://img.shields.io/badge/Website-Friend_%26_Mahika-0f766e?style=for-the-badge)](https://fxxsoon-voice.pages.dev)
 
 </div>
@@ -46,6 +47,7 @@ A public voice and chat website where anyone can talk to Friend and Mahika, ask 
 
 - **YouTube:** https://www.youtube.com/@fxxsoon.official
 - **Instagram:** https://www.instagram.com/soonfxx
+- **Facebook:** https://www.facebook.com/people/Fxxsoon/61593891195098/
 - **Website:** https://fxxsoon-voice.pages.dev
 
 ---
